@@ -5,7 +5,7 @@ This repository hosts the Privacy Policy for the Sentency mobile application.
 ## URL
 
 The Privacy Policy is available at:
-https://lunguster.github.io/sentency-privacy-policy/
+https://lunthemes.github.io/sentency-privacy-policy/
 
 ## Setup
 
